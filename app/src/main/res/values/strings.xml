@@ -1,3 +1,32 @@
 <resources>
-    <string name="app_name">LLMChat</string>
+    <string name="app_name">LLM Chat</string>
+    <string name="splash_tagline">Чат с искусственным интеллектом</string>
+
+    <string name="auth_title">Добро пожаловать</string>
+    <string name="auth_subtitle">Войдите или создайте аккаунт, чтобы начать</string>
+    <string name="auth_login_hint">Логин</string>
+    <string name="auth_password_hint">Пароль</string>
+    <string name="auth_field_required">Заполните поле</string>
+    <string name="auth_button_login">Вход</string>
+    <string name="auth_button_register">Регистрация</string>
+
+    <string name="error_generic">Что-то пошло не так</string>
+    <string name="action_retry">Попробовать ещё раз</string>
+
+    <string name="chats_logout">Выход</string>
+    <string name="chats_new_chat">Новый чат</string>
+    <string name="chats_empty_title">Пока нет чатов</string>
+    <string name="chats_empty_message">Начните новый чат кнопкой ниже</string>
+
+    <string name="logout_dialog_title">Выход из аккаунта</string>
+    <string name="logout_dialog_message">Вы действительно хотите выйти?</string>
+    <string name="logout_dialog_confirm">Выйти</string>
+    <string name="logout_dialog_cancel">Отмена</string>
+
+    <string name="chat_back">Назад</string>
+    <string name="chat_send">Отправить</string>
+    <string name="chat_input_hint">Сообщение</string>
+    <string name="chat_thinking">Думаю…</string>
+    <string name="chat_empty_title">Здесь пока пусто</string>
+    <string name="chat_empty_message">Задайте свой первый вопрос</string>
 </resources>
